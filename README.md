@@ -31,7 +31,7 @@ By maximizing the entropy, the script suggests the word that eliminates the most
 ## 👥 Authors & Contributors
 This project was developed collaboratively by:
 
-* **Badr Ashraf** (Boda) - [@BadrAshraf20](https://github.com/BadrAshraf20)
+* **Badr Ashraf** - [@BadrAshraf20](https://github.com/BadrAshraf20)
 * **Amr Ahmed** - [@AmrAhmed292](https://github.com/AmrAhmed292)
 
 *Computer and Systems Engineering Students at Alexandria University.*
